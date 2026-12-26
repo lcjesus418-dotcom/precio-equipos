@@ -22,7 +22,7 @@ const provider = new GoogleAuthProvider();
    Solo estos usuarios podrán ingresar.
 */
 const CORREOS_AUTORIZADOS = [
-  "moreanotatiana0@gmail.com"
+  "lcjesus418@gmail.com"
 ];
 
 function estaAutorizado(email) {
